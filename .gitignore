@@ -1,0 +1,17 @@
+# Dependencies and build artifacts
+node_modules/
+dist/
+
+# Local environment files (keep the safe template)
+.env
+.env.*
+!.env.example
+
+# Runtime credentials and local application data
+credentials.json
+.anyllm-proxy/
+.mimosa/
+.zcode/
+
+# Logs
+*.log

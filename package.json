@@ -1,0 +1,32 @@
+{
+  "name": "anyllm-proxy",
+  "version": "0.1.0",
+  "description": "Unified local proxy for LLM providers — OAuth subscription login or API key, exposed as independent OpenAI-compatible endpoints.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "anyllm": "dist/cli/login.js"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "login": "tsx src/cli/login.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.14.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}
